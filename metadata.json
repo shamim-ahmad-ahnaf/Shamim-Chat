@@ -1,0 +1,5 @@
+{
+  "name": "SHAMIM CHAT",
+  "description": "A premium, fully-featured private chat application by Shamim. Secure, fast, and completely free for everyone.",
+  "requestFramePermissions": ["camera", "microphone"]
+}
